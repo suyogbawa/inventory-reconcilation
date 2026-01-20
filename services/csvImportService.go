@@ -13,12 +13,12 @@ import (
 )
 
 func InitCSVToDBImport() error {
-	// err := LoadProductsCSV(config.DB, "/Users/suyogbawa/Suyog/inventory_dummy_csv/products.csv")
-	// if err != nil {
-	// 	fmt.Println(err)
-	// 	return err
-	// }
-	err := LoadPurchasesCSV(config.DB, "/Users/suyogbawa/Suyog/inventory_dummy_csv/purchases.csv")
+	err := LoadProductsCSV(config.DB, "/Users/suyogbawa/Suyog/inventory_dummy_csv/products.csv")
+	if err != nil {
+		fmt.Println(err)
+		return err
+	}
+	err = LoadPurchasesCSV(config.DB, "/Users/suyogbawa/Suyog/inventory_dummy_csv/purchases.csv")
 	if err != nil {
 		fmt.Println(err)
 		return err

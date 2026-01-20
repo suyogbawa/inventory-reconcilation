@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"inventory-reconsilation/config"
 	"inventory-reconsilation/routes"
+	"inventory-reconsilation/services"
 
 	"github.com/gin-gonic/gin"
 )
@@ -14,7 +15,7 @@ func init() {
 		fmt.Println("Database connection failed:", err)
 		return
 	}
-	//services.InitCSVToDBImport()
+	services.InitCSVToDBImport()
 }
 func main() {
 	gin.SetMode(gin.DebugMode)
