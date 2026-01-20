@@ -8,6 +8,9 @@ import (
 
 func ApiRoutes(router *gin.Engine) {
 	api := router.Group("/api/inventory")
-	api.GET("/anomalies/:month", controllers.GetAnomalyReportHandler)
+	api.GET("/anomalies", controllers.GetAnomalyReportHandler)
+
+	api.GET("/anomalies2", controllers.GetInventoryAnomaliesHandler2)
+
 	// api.POST("/import", controllers.ImportCSV) // Endpoint to trigger CSV load
 }
